@@ -1,0 +1,168 @@
+<!DOCTYPE html> 
+<html>
+    <body>
+        <img id = "Button1" usemap="#Map1"src = "C:\Users\Generation\Downloads\Button1.jpg"width="100" height="100"style="position:absolute; left:900px; top:1000px;" alt = "1"> 
+        <img id = "Button2" usemap="#Map2"src = "C:\Users\Generation\Downloads\Button2.jpg"width="100" height="100"style="position:absolute; left:1000px; top:1000px;" alt = "2"> 
+        <img id = "Button3" usemap="#Map3"src = "C:\Users\Generation\Downloads\Button3.png"width="100" height="100"style="position:absolute; left:1100px; top:1000px;" alt = "3"> 
+        <img id = "Button4" usemap="#Map4"src = "C:\Users\Generation\Downloads\Button4.jpg"width="100" height="100"style="position:absolute; left:1200px; top:1000px;" alt = "4"> 
+        <img id = "Button5" usemap="#Map5"src = "C:\Users\Generation\Downloads\Button5.jpg"width="100" height="100"style="position:absolute; left:900px; top:900px;" alt = "5"> 
+        <img id = "Button6" usemap="#Map6"src = "C:\Users\Generation\Downloads\Button6.jpg"width="100" height="100"style="position:absolute; left:1000px; top:900px;" alt = "6"> 
+        <img id = "Button7" usemap="#Map7"src = "C:\Users\Generation\Downloads\Button7.png"width="100" height="100"style="position:absolute; left:1100px; top:900px;" alt = "7"> 
+        <img id = "Button8" usemap="#Map8"src = "C:\Users\Generation\Downloads\Button8.png"width="100" height="100"style="position:absolute; left:1200px; top:900px;" alt = "8"> 
+        <img id = "Button9" usemap="#Map9"src = "C:\Users\Generation\Downloads\Button9.png"width="100" height="100"style="position:absolute; left:900px; top:800px;" alt = "9"> 
+        <img id = "Button0" usemap="#Map0"src = "C:\Users\Generation\Downloads\Button0.jpg"width="100" height="100"style="position:absolute; left:1000px; top:800px;" alt = "0"> 
+        <img id = "Operations" usemap="#Mapop"src = "C:\Users\Generation\Pictures\Screenshots\Operations.png"width="550" height="100"style="position:absolute; left:900px; top:700px;" alt = "              +             -             *             /               =             ">
+        <img id = "Display" src = "C:\Users\Generation\Pictures\Screenshots\Display.png"width="600" height="150"style="position:absolute; left:875px; top:550px;"> 
+        <p id = "demo" style = "position: absolute;top: 600px;left: 1190px;"></p>
+        <p id = "no1dis" style = "position: absolute;top: 600px;left: 980px;"></p>
+        <p id = "opdis" style = "position: absolute;top: 600px;left: 1050px;"></p>
+        <p id = "no2dis" style = "position: absolute;top: 600px;left: 1120px;"></p>
+        <map name="Map1">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_1_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map2">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_2_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map3">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_3_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map4">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_4_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map5">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_5_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map6">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_6_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map7">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_7_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map8">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_8_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map9">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_9_func()" href="javascript:void(0);">
+        </map>
+        <map name="Map0">
+        <area shape="rect" coords="0,0,100,100" onclick="Button_0_func()" href="javascript:void(0);">
+        </map>
+        <map name="Mapop">
+        <area shape="rect" coords="0,0,110,100" onclick="Button_Plus_func()" href="javascript:void(0);">
+        <area shape="rect" coords="110,0,220,100" onclick="Button_Minus_func()" href="javascript:void(0);">
+        <area shape="rect" coords="220,0,330,100" onclick="Button_Times_func()" href="javascript:void(0);">
+        <area shape="rect" coords="330,0,440,100" onclick="Button_Divide_func()" href="javascript:void(0);">
+        <area shape="rect" coords="440,0,550,100" onclick="Button_Equals_func()" href="javascript:void(0);">
+        </map>
+        <script>
+            var a = 0;
+            var d = 0;
+            let Inc = "";
+            let In1 = "";
+            let In2 = "";
+            let int1;
+            let oper = "";
+            
+            function Button_1_func() {
+                Inc += "1";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_2_func() {
+                Inc += "2";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_3_func() {
+                Inc += "3";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_4_func() {
+                Inc += "4";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_5_func() {
+                Inc += "5";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_6_func() {
+                Inc += "6";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_7_func() {
+                Inc += "7";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_8_func() {
+                Inc += "8";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_9_func() {
+                Inc += "9";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_0_func() {
+                Inc += "0";
+                document.getElementById('demo').innerHTML=Inc;
+            }
+            function Button_Plus_func() {
+                In1 = Inc;
+                a = 10
+                d++;
+                int1 = Number(In1);
+                document.getElementById('no1dis').innerHTML=Inc;
+                Inc = "";
+                document.getElementById('demo').innerHTML= "+" ;
+            }
+            function Button_Minus_func() {
+                In1 = Inc;
+                a = 11
+                d++;
+                int1 = Number(In1);
+                document.getElementById('no1dis').innerHTML=Inc;
+                Inc = "";
+                document.getElementById('demo').innerHTML= "-" ;
+            }
+            function Button_Times_func() {
+                In1 = Inc;
+                a = 12
+                d++;
+                int1 = Number(In1);
+                document.getElementById('no1dis').innerHTML=Inc;
+                Inc = "";
+                document.getElementById('demo').innerHTML= "*"  ;
+            }
+            function Button_Divide_func() {
+                In1 = Inc;
+                a = 13
+                d++;
+                int1 = Number(In1);
+                document.getElementById('no1dis').innerHTML=Inc;
+                Inc = "";
+                document.getElementById('demo').innerHTML="/";
+            }
+            function Button_Equals_func() {
+                document.getElementById('no2dis').innerHTML=Inc;
+                In2 = Inc;
+                let int2 = Number(In2);
+                let result;
+                if (a == 10) {
+                    oper = "+";
+                    result = int1 + int2;
+                }
+                if (a == 11) {
+                    oper = "-";
+                    result = int1 - int2;
+                }
+                if (a == 12) {
+                    oper = "*";
+                    result = int1 * int2;
+                }
+                if (a == 13) {
+                    oper = "/";
+                    result = int1 / int2;
+                }
+                document.getElementById('opdis').innerHTML=oper;
+                document.getElementById('demo').innerHTML= "=" + result;
+            }        
+        </script>
+    </body>
+</html>
