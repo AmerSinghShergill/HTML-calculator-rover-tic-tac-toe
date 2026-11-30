@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tic-Tack-Toe</title>
+        <link rel = "stylesheet" href = "style6.css">
+    </head>
+    <body>
+        <p>Hello. This is Tic-Tac-Toe in HTML, JS, and CSS!</p>
+        <p id = "001">Next player: X</p>
+        <img usemap ="#sq"src = "C:\Users\Generation\Desktop\3x3 grid.jpg">
+        <map name = "sq">
+            <area shape="rect" coords="0,0,100,100" onclick="square0()" href="javascript:void(0);">
+            <area shape="rect" coords="100,0,200,100" onclick="square1()" href="javascript:void(0);">
+            <area shape="rect" coords="200,0,300,100" onclick="square2()" href="javascript:void(0);">
+            <area shape="rect" coords="0,100,100,200" onclick="square3()" href="javascript:void(0);">
+            <area shape="rect" coords="100,100,200,200" onclick="square4()" href="javascript:void(0);">
+            <area shape="rect" coords="200,100,300,200" onclick="square5()" href="javascript:void(0);">
+            <area shape="rect" coords="0,200,100,300" onclick="square6()" href="javascript:void(0);">
+            <area shape="rect" coords="100,200,200,300" onclick="square7()" href="javascript:void(0);">
+            <area shape="rect" coords="200,200,300,300" onclick="square8()" href="javascript:void(0);">
+        </map>
+        <div id="p000"></div>
+        <div id="p002"></div>
+        <div id="p003"></div>
+        <div id="p004"></div>
+        <div id="p005"></div>
+        <div id="p006"></div>
+        <div id="p007"></div>
+        <div id="p008"></div>
+        <div id="p009"></div>
+        <script>
+            let a = "X";
+            let sq0 = 0;
+            let sq1 = 0;
+            let sq2 = 0;
+            let sq3 = 0;
+            let sq4 = 0;
+            let sq5 = 0;
+            let sq6 = 0;
+            let sq7 = 0;
+            let sq8 = 0;
+            let clk = 0;
+            let arrsq3x3 = [
+                ["","",""],
+                ["","",""],
+                ["","",""]
+            ];
+            function square0() {
+                if (sq0 == 0) {
+                    sq0 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p000").textContent = "X";
+                        arrsq3x3[0][0] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p000").textContent = "O";
+                        arrsq3x3[0][0] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+                
+                
+            
+            function square1() {
+                if (sq1 == 0) {
+                    sq1 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p002").textContent = "X";
+                        arrsq3x3[0][1] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p002").textContent = "O";
+                        arrsq3x3[0][1] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+            function square2() {
+                if (sq2 == 0) {
+                    sq2 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p003").textContent = "X";
+                        arrsq3x3[0][2] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p003").textContent = "O";
+                        arrsq3x3[0][2] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+            function square3() {
+                if (sq3 == 0) {
+                    sq3 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p004").textContent = "X";
+                        arrsq3x3[1][0] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p004").textContent = "O";
+                        arrsq3x3[1][0] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+            function square4() {
+                if (sq4 == 0) {
+                    sq4 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p005").textContent = "X";
+                        arrsq3x3[1][1] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p005").textContent = "O";
+                        arrsq3x3[1][1] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+            function square5() {
+                if (sq5 == 0) {
+                    sq5 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p006").textContent = "X";
+                        arrsq3x3[1][2] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    
+
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p006").textContent = "O";
+                        arrsq3x3[1][2] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+            function square6() {
+                if (sq6 == 0) {
+                    sq6 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p007").textContent = "X";
+                        arrsq3x3[2][0] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p007").textContent = "O";
+                        arrsq3x3[2][0] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+            function square7() {
+                if (sq7 == 0) {
+                    sq7 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p008").textContent = "X";
+                        arrsq3x3[2][1] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p008").textContent = "O";
+                        arrsq3x3[2][1] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+            function square8() {
+                if (sq8 == 0) {
+                    sq8 = 1;
+                    clk++;
+                    if (a == "X") {
+                        document.getElementById("001").textContent = "Next player: O";
+                        a = "O";
+                        document.getElementById("p009").textContent = "X";
+                        arrsq3x3[2][2] = "X";
+                        if(clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "XXX" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "XXX" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "XXX" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "XXX" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "XXX") {
+                                alert("X wins!");
+                                document.getElementById("001").textContent = "Winner: X";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    
+                    } else {
+                        document.getElementById("001").textContent = "Next player: X";
+                        a = "X";
+                        document.getElementById("p009").textContent = "O";
+                        arrsq3x3[2][2] = "O";
+                        if (clk >= 5){
+                            if (arrsq3x3[0][0] + arrsq3x3[0][1] + arrsq3x3[0][2] == "OOO" || arrsq3x3[1][0] + arrsq3x3[1][1] + arrsq3x3[1][2] == "OOO" || arrsq3x3[2][0] + arrsq3x3[2][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][0] + arrsq3x3[2][0] == "OOO" || arrsq3x3[0][1] + arrsq3x3[1][1] + arrsq3x3[2][1] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][2] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][0] + arrsq3x3[1][1] + arrsq3x3[2][2] == "OOO" || arrsq3x3[0][2] + arrsq3x3[1][1] + arrsq3x3[2][0] == "OOO") {
+                                alert("O wins!");
+                                document.getElementById("001").textContent = "Winner: O";
+                                sq0 = 1;
+                                sq1 = 1;
+                                sq2 = 1;
+                                sq3 = 1;
+                                sq4 = 1;
+                                sq5 = 1;
+                                sq6 = 1;
+                                sq7 = 1;
+                                sq8 = 1;
+                            }
+                        }
+                    }
+                }
+            }
+        </script>
+    </body>
+</html>
