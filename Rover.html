@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        background-color: rgb(255, 255, 255);
+      }
+    </style>
+  </head>
+<body>
+  <img id="Rover" src="Persevance.png"width="100" height="100"style="position:absolute; left:0px; top:100px;" alt = "Their is supposed to be a rover here">
+
+<script>
+  let img = document.getElementById("Rover");
+  let leftPos = 0;
+  let topPos = 100;
+
+  function animateLeft() {
+    leftPos += 2;
+    img.style.left = leftPos + "px";
+  }
+
+  function animateDown() {
+    topPos += 2;
+    img.style.top = topPos + "px";
+  }
+
+  function animateUp() {
+    topPos -= 2;
+    img.style.top = topPos + "px";
+  }
+    function animateRight() {
+    leftPos -= 1;
+    img.style.left = leftPos + "px";
+  }
+
+  document.onkeydown = function(e) {
+    if (e.keyCode === 39 || e.keyCode === 68) { // Left arrow
+      animateLeft();
+    }
+    if (e.keyCode === 40 || e.keyCode === 83) { // Down arrow
+      animateDown();
+    }
+    if (e.keyCode === 38 || e.keyCode === 87) { // Up arrow
+      animateUp();
+    }
+    if (e.keyCode === 37) { // Right arrow
+      animateRight();
+    }
+  };
+</script>
+</body>
+</html>
